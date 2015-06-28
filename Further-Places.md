@@ -2,4 +2,13 @@
 #### Python
 
 * [Dive Into Python](http://www.diveintopython.net) is a free book available online. Good for experienced programmers.
-* [Another one](http://www.diveintopython.net)
+* [The Python Tutorial](https://docs.python.org/2/tutorial/) . The official tutorial. A good short tutorial.
+* [LearnPython.org](http://www.learnpython.org). Online, interactive begiiner's tutorial.
+* [PythonWiki](https://wiki.python.org/moin/BeginnersGuide/). The starting point at the Python wiki.
+
+#### IPython
+
+* [IPython](http://www.ipython.org/) The official site.
+* [A gallery of interesting IPython Notebooks](https://github.com/ipython/ipython/wiki/A-gallery-of-interesting-IPython-Notebooks).
+An excellent collection of IPython notebooks.
+*
