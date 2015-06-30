@@ -22,8 +22,9 @@ The equal sign (=) is used to assign a value to a variable
 900
 ```
 
-In interactive mode, the last printed expression is assigned to the variable _. This means that when
-you are using Python as a desk calculator, it is somewhat easier to continue calculations, for example:
+In interactive mode, the last printed expression is assigned to the variable _. This 
+means that when you are using Python as a desk calculator, it is somewhat easier to 
+continue calculations, for example:
 
 ``` python
 >>> tax = 12.5 / 100
@@ -35,8 +36,9 @@ you are using Python as a desk calculator, it is somewhat easier to continue cal
 >>> round(_, 2)
 113.06
 ```
-Besides numbers, Python can also manipulate strings, which can be expressed in several ways.
-They can be enclosed in single quotes ('...') or double quotes ("...") with the same result [2]. \ can be used to escape quotes:
+Besides numbers, Python can also manipulate strings, which can be expressed in several 
+ways. They can be enclosed in single quotes ('...') or double quotes ("...") with the 
+same result [2]. \ can be used to escape quotes:
 
 ``` python
 >>> 'spam eggs'  # single quotes

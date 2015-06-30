@@ -6,8 +6,17 @@
 
 **Install 'Anaconda' from [http://continuum.io/downloads](http://continuum.io/downloads)**
 
-This installs python and IPython onto your Mac without root permissions.
+This installs python and IPython onto your Mac without admin access.
 
-**Install 'Text Wrangler` and it's command line tools**
+**Install 'Text Wrangler` and it's CLI**
 
-Grab it from <http://www.barebones.com/products/textwrangler/>. We will want the command line tools installed later.
+Grab it from <http://www.barebones.com/products/textwrangler/> and put it in 
+`~/Applications`.
+
+Then :
+
+``` bash
+alias edit=alias edit=~/Applications/TextWrangler.app/Contents/Helpers/edit
+
+EDITOR="edit -w" ; export EDITOR
+```
