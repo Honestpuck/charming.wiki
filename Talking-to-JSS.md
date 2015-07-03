@@ -1,6 +1,6 @@
 ## Set it up
 
-sys.path.append('/System/Library/Frameworks/Python.framework/Versions/2.7/Extras/lib/python/PyObjC')
+pip install python-jss
 
-Grab 'FoundationPlist.pyc' from Munki.
+sys.path.append('/System/Library/Frameworks/Python.framework/Versions/2.7/Extras/lib/python/PyObjC')
 
