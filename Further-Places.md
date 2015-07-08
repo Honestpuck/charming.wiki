@@ -24,6 +24,6 @@ officlal tutorial
 
 #### Mac System Administration
 
-* Enterprise Mac Administrator's Guide](http://www.amazon.com/Enterprise-Administrators-Guide-Books-Professionals/dp/1430224436/ref=pd_bxgy_14_text_y) Good book co-authored by Charles Edge
+* [Enterprise Mac Administrator's Guide](http://www.amazon.com/Enterprise-Administrators-Guide-Books-Professionals/dp/1430224436/ref=pd_bxgy_14_text_y) Good book co-authored by Charles Edge
 * [AFP548](https://www.afp548.com) Where the serious boys hang out.
   
