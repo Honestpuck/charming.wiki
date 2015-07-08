@@ -15,7 +15,14 @@ An excellent collection of IPython notebooks.
 * [Introducing IPython](http://ipython.org/ipython-doc/stable/interactive/tutorial.html) The
 officlal tutorial
 
-### Mac System Administration
+#### python-jss
+
+* [python-jss](https://github.com/sheagcraig/python-jss) The official site
+* [Shea Craig](http://labs.da.org/wordpress/sheagcraig/) The author's blog
+* [ElementTree](http://effbot.org/zone/element-index.htm) The XML library
+* [The ElementTree XML API](https://docs.python.org/2/library/xml.etree.elementtree.html) Short ElementTree tutorial at python.org
+
+#### Mac System Administration
 
 *
   [Enterprise Mac Administrator's Guide](http://www.amazon.com/Enterprise-Administrators-Guide-Books-Professionals/dp/1430224436/ref=pd_bxgy_14_text_y)
