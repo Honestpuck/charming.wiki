@@ -16,7 +16,8 @@ Grab it from <http://www.barebones.com/products/textwrangler/> and put it in
 Then :
 
 ``` bash
-alias edit=alias edit=~/Applications/TextWrangler.app/Contents/Helpers/edit
-
-EDITOR="edit -w" ; export EDITOR
+mkdir ~/bin
+cp ~/Applications/TextWrangler.app/Contents/Helpers/edit ~/bin
+export PATH="/Users/<name>/bin:$PATH"
+export EDITOR="edit -w"
 ```
