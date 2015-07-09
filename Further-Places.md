@@ -13,7 +13,8 @@
 An excellent collection of IPython notebooks.
 * [IPython Anywhere](https://www.pythonanywhere.com/try-ipython/) IPython running in your browser.
 * [Introducing IPython](http://ipython.org/ipython-doc/stable/interactive/tutorial.html) The
-officlal tutorial
+official tutorial
+* [Gnu Readline](http://cnswww.cns.cwru.edu/php/chet/readline/rltop.html) The Gnu readline home page
 
 #### python-jss
 
@@ -25,5 +26,6 @@ officlal tutorial
 #### Mac System Administration
 
 * [Enterprise Mac Administrator's Guide](http://www.amazon.com/Enterprise-Administrators-Guide-Books-Professionals/dp/1430224436/ref=pd_bxgy_14_text_y) Good book co-authored by Charles Edge
+* [Krypted.com](http://krypted.com) Charles Edge's website.
 * [AFP548](https://www.afp548.com) Where the serious boys hang out.
   
