@@ -10,4 +10,4 @@ defaults write ~/Library/Preferences/com.github.sheagcraig.python-jss.plist jss_
 defaults write ~/Library/Preferences/com.github.sheagcraig.python-jss.plist jss_url “https://mdm.compnow.com.au:8443/demo”
 ```
 
-
+You might want to add the PYTHONPATH line to your `.bash_profile` file :)
