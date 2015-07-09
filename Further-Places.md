@@ -22,6 +22,7 @@ official tutorial
 * [Shea Craig](http://labs.da.org/wordpress/sheagcraig/) The author's blog
 * [ElementTree](http://effbot.org/zone/element-index.htm) The XML library used by python-mss
 * [The ElementTree XML API](https://docs.python.org/2/library/xml.etree.elementtree.html) Short ElementTree tutorial at python.org
+* [JSS API - https://myjss.com/api](https://myjss.com/api) The JSS API documentation (change `myjss.com` to your JSS address).
 
 #### Mac System Administration
 
