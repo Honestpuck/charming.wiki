@@ -22,7 +22,7 @@ cp ~/Applications/TextWrangler.app/Contents/Helpers/edit ~/bin
 Then you need to add the followng to `.bash_profile.
 
 ```
-export PATH="/Users/<name>/bin:$PATH"
+export PATH="/Users/xworld/bin:$PATH"
 export EDITOR="edit -w"
 ```
 
