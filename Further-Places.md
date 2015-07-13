@@ -27,7 +27,7 @@ official tutorial
 
 #### Mac System Administration
 
-* [Enterprise Mac Administrator's Guide](http://www.amazon.com/Enterprise-Administrators-Guide-Books-Professionals/dp/1430224436/ref=pd_bxgy_14_text_y) Good book co-authored by Charles Edge
+* [Enterprise Mac Administrator's Guide](http://www.amazon.com/Enterprise-Administrators-Guide-Books-Professionals/dp/1430224436/ref=pd_bxgy_14_text_y) Good book co-authored by Charles Edge. You should probably wait to buy it when the new editioncomes out at about rhe same timeas El Capitan.
 * [Krypted.com](http://krypted.com) Charles Edge's website.
 * [AFP548](https://www.afp548.com) Where the serious boys hang out.
   
